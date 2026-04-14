@@ -81,7 +81,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
   return (
     <Link href={`/products/${product.id}`}>
       <div className={cn(
-        "group relative bg-card border border-card-border rounded-2xl overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5",
+        "group relative bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-all duration-300",
         className
       )}>
         {/* Image */}
@@ -123,10 +123,10 @@ export function ProductCard({ product, className }: ProductCardProps) {
             <button
               onClick={handleWishlist}
               className={cn(
-                "p-2 rounded-xl shadow-md transition-colors",
+                "p-2 rounded shadow-md transition-colors",
                 inWishlist
-                  ? "bg-destructive text-destructive-foreground"
-                  : "bg-background text-foreground hover:bg-destructive hover:text-destructive-foreground"
+                  ? "bg-red-500 text-white"
+                  : "bg-white text-gray-600 hover:bg-red-500 hover:text-white"
               )}
             >
               <Heart className="w-4 h-4" fill={inWishlist ? "currentColor" : "none"} />
@@ -134,7 +134,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
             <button
               onClick={handleAddToCart}
               disabled={product.stock === 0}
-              className="p-2 rounded-xl bg-primary text-primary-foreground shadow-md hover:bg-primary/90 transition-colors disabled:opacity-50"
+              className="p-2 rounded bg-primary text-white shadow-md hover:bg-primary/90 transition-colors disabled:opacity-50"
             >
               <ShoppingCart className="w-4 h-4" />
             </button>
