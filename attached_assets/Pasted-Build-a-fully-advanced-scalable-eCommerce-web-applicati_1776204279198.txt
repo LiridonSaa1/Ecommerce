@@ -1,0 +1,81 @@
+Build a fully advanced, scalable eCommerce web application with a modern, premium UI/UX design and a powerful admin panel.
+
+🔹 General Requirements
+Use modern technologies (React + Node.js / Laravel + Vue / Next.js preferred)
+Fully responsive (mobile, tablet, desktop)
+Clean, minimal, premium UI (similar to Apple / Stripe / Shopify style)
+Fast performance and optimized loading
+Secure authentication system
+🔹 User Features (Customer Side)
+User registration & login (email, Google optional)
+Browse products with:
+Categories & subcategories
+Advanced filters (price, rating, brand, availability)
+Search with live suggestions
+Product page:
+Image gallery (zoom, multiple images)
+Description, specs, reviews
+Ratings & comments
+Shopping cart:
+Add/remove/update quantity
+Save for later
+Checkout system:
+Address form
+Payment integration (Stripe / PayPal simulation ok)
+Order tracking system
+Wishlist system
+User profile:
+Orders history
+Saved addresses
+Settings
+🔹 Admin Panel (VERY IMPORTANT)
+
+Create a powerful and easy-to-use admin dashboard:
+
+Dashboard overview:
+Total sales
+Orders
+Users
+Revenue charts
+Product Management:
+Add/edit/delete products
+Upload multiple images
+Manage stock
+Set discounts
+Category Management:
+Create nested categories
+Order Management:
+View all orders
+Update order status (pending, shipped, delivered)
+Invoice view
+User Management:
+View users
+Block/activate users
+Reviews Management:
+Approve/delete reviews
+Coupons & Discounts:
+Create discount codes
+🔹 UI / UX Design (SUPER IMPORTANT)
+Modern dashboard design (like Shopify admin)
+Smooth animations
+Dark / Light mode
+Beautiful product cards
+Sticky navbar with cart preview
+Micro-interactions (hover effects, transitions)
+Clean typography and spacing
+🔹 Advanced Features
+Real-time notifications (orders, messages)
+Analytics charts (sales, users growth)
+Multi-language support
+SEO optimized pages
+API-ready architecture
+🔹 Bonus Features (if possible)
+Live chat support
+AI product recommendations
+Recently viewed products
+Flash sales / countdown timers
+🔹 Deliverables
+Full working project
+Clean and structured code
+Admin credentials
+Instructions to run locally
