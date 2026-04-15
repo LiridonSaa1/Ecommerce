@@ -151,10 +151,10 @@ export default function Home() {
               <h1 className="text-[3.2rem] font-extrabold text-white leading-[1.1] mb-8">Apple<br />iPhone</h1>
               <button
                 onClick={() => navigate("/products?category=Electronics")}
-                className="self-start text-white font-bold px-8 py-3 rounded-sm transition-all text-base"
-                style={{ background: "#f5a623" }}
-                onMouseEnter={e => (e.currentTarget.style.background = "#e09615")}
-                onMouseLeave={e => (e.currentTarget.style.background = "#f5a623")}
+                className="self-start text-white font-bold px-8 py-3 rounded-lg transition-all text-base"
+                style={{ background: `linear-gradient(90deg, ${CYAN_D}, ${PURPLE})` }}
+                onMouseEnter={e => (e.currentTarget.style.filter = "brightness(1.12)")}
+                onMouseLeave={e => (e.currentTarget.style.filter = "")}
               >
                 Shop Now
               </button>
@@ -169,7 +169,7 @@ export default function Home() {
             </div>
             <div className="w-[28%] pr-14 pl-4 py-10 z-10 flex flex-col justify-center items-end text-right">
               <h2 className="text-[3.2rem] font-extrabold text-white leading-[1.1] mb-5">Smart<br />Phone</h2>
-              <div className="mb-5 px-5 py-2 text-sm font-semibold text-white border border-[#f5a623] rounded-sm">
+              <div className="mb-5 px-5 py-2 text-sm font-semibold text-white border border-white/40 rounded-lg">
                 Difference Looks &amp; Stylus Everywhere!
               </div>
               <p className="text-[2.5rem] font-bold text-white">$299.00</p>

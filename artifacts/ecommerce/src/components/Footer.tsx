@@ -1,9 +1,12 @@
 import { Link } from "wouter";
 import { Package, Facebook, Twitter, Instagram, Youtube, Mail, Phone, MapPin } from "lucide-react";
 
+const CYAN_D = "#06b6d4";
+const PURPLE = "#7c3aed";
+
 export function Footer() {
   return (
-    <footer style={{ background: "#1a2035", color: "#fff" }}>
+    <footer style={{ background: "#0b0f1a", color: "#fff" }}>
       {/* Top section */}
       <div className="max-w-7xl mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
@@ -11,7 +14,10 @@ export function Footer() {
           {/* Column 1 — About */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 bg-[#f5a623] rounded flex items-center justify-center flex-shrink-0">
+              <div
+                className="w-9 h-9 rounded flex items-center justify-center flex-shrink-0"
+                style={{ background: `linear-gradient(135deg, ${CYAN_D}, ${PURPLE})` }}
+              >
                 <Package className="w-5 h-5 text-white" />
               </div>
               <div className="leading-tight">
@@ -24,8 +30,15 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3">
               {[Facebook, Twitter, Instagram, Youtube].map((Icon, i) => (
-                <a key={i} href="#" className="w-8 h-8 rounded bg-white/10 hover:bg-[#f5a623] flex items-center justify-center transition-colors">
-                  <Icon className="w-4 h-4 text-white" />
+                <a
+                  key={i}
+                  href="#"
+                  className="w-8 h-8 rounded bg-white/10 flex items-center justify-center transition-all"
+                  style={{ color: "#fff" }}
+                  onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = `linear-gradient(135deg, ${CYAN_D}, ${PURPLE})`; }}
+                  onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.1)"; }}
+                >
+                  <Icon className="w-4 h-4" />
                 </a>
               ))}
             </div>
@@ -35,7 +48,7 @@ export function Footer() {
           <div>
             <h3 className="text-white font-bold text-base mb-4 uppercase tracking-wide">
               Customer Service
-              <div className="w-8 h-0.5 bg-[#f5a623] mt-2" />
+              <div className="mt-2 h-0.5 w-8 rounded-full" style={{ background: `linear-gradient(90deg, ${CYAN_D}, ${PURPLE})` }} />
             </h3>
             <ul className="space-y-2.5">
               {[
@@ -46,7 +59,13 @@ export function Footer() {
                 { href: "/register", label: "Create Account" },
               ].map(item => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-white/50 hover:text-[#f5a623] text-sm transition-colors">
+                  <Link
+                    href={item.href}
+                    className="text-sm text-white/50 transition-colors"
+                    style={{ display: "inline-block" }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = CYAN_D; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = "rgba(255,255,255,0.5)"; }}
+                  >
                     {item.label}
                   </Link>
                 </li>
@@ -58,7 +77,7 @@ export function Footer() {
           <div>
             <h3 className="text-white font-bold text-base mb-4 uppercase tracking-wide">
               Categories
-              <div className="w-8 h-0.5 bg-[#f5a623] mt-2" />
+              <div className="mt-2 h-0.5 w-8 rounded-full" style={{ background: `linear-gradient(90deg, ${CYAN_D}, ${PURPLE})` }} />
             </h3>
             <ul className="space-y-2.5">
               {[
@@ -70,7 +89,13 @@ export function Footer() {
                 { href: "/products?isFlashSale=true", label: "Flash Sale" },
               ].map(item => (
                 <li key={item.href}>
-                  <Link href={item.href} className="text-white/50 hover:text-[#f5a623] text-sm transition-colors">
+                  <Link
+                    href={item.href}
+                    className="text-sm text-white/50 transition-colors"
+                    style={{ display: "inline-block" }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = CYAN_D; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = "rgba(255,255,255,0.5)"; }}
+                  >
                     {item.label}
                   </Link>
                 </li>
@@ -82,19 +107,19 @@ export function Footer() {
           <div>
             <h3 className="text-white font-bold text-base mb-4 uppercase tracking-wide">
               Contact Us
-              <div className="w-8 h-0.5 bg-[#f5a623] mt-2" />
+              <div className="mt-2 h-0.5 w-8 rounded-full" style={{ background: `linear-gradient(90deg, ${CYAN_D}, ${PURPLE})` }} />
             </h3>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start gap-3 text-sm text-white/50">
-                <MapPin className="w-4 h-4 text-[#f5a623] flex-shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 flex-shrink-0 mt-0.5" style={{ color: CYAN_D }} />
                 123 Market Street, San Francisco, CA 94103
               </li>
               <li className="flex items-center gap-3 text-sm text-white/50">
-                <Phone className="w-4 h-4 text-[#f5a623] flex-shrink-0" />
+                <Phone className="w-4 h-4 flex-shrink-0" style={{ color: CYAN_D }} />
                 +1 800 SHOPLUX
               </li>
               <li className="flex items-center gap-3 text-sm text-white/50">
-                <Mail className="w-4 h-4 text-[#f5a623] flex-shrink-0" />
+                <Mail className="w-4 h-4 flex-shrink-0" style={{ color: CYAN_D }} />
                 support@shoplux.com
               </li>
             </ul>
@@ -105,9 +130,17 @@ export function Footer() {
                 <input
                   type="email"
                   placeholder="Your email address"
-                  className="flex-1 px-3 py-2 text-sm bg-white/10 border border-white/10 text-white placeholder:text-white/30 focus:outline-none focus:border-[#f5a623] rounded-l"
+                  className="flex-1 px-3 py-2 text-sm bg-white/10 border border-white/10 text-white placeholder:text-white/30 focus:outline-none rounded-l"
+                  style={{ transition: "border-color 0.2s" }}
+                  onFocus={e => { (e.target as HTMLElement).style.borderColor = CYAN_D; }}
+                  onBlur={e => { (e.target as HTMLElement).style.borderColor = "rgba(255,255,255,0.1)"; }}
                 />
-                <button className="px-4 py-2 bg-[#f5a623] hover:bg-[#e09615] text-white text-sm font-semibold rounded-r transition-colors">
+                <button
+                  className="px-4 py-2 text-white text-sm font-semibold rounded-r transition-all"
+                  style={{ background: `linear-gradient(90deg, ${CYAN_D}, ${PURPLE})` }}
+                  onMouseEnter={e => { (e.currentTarget).style.filter = "brightness(1.12)"; }}
+                  onMouseLeave={e => { (e.currentTarget).style.filter = ""; }}
+                >
                   Go
                 </button>
               </div>
@@ -130,7 +163,6 @@ export function Footer() {
               </a>
             ))}
           </div>
-          {/* Payment icons */}
           <div className="flex items-center gap-2">
             {["VISA", "MC", "PayPal", "Amex"].map(card => (
               <span key={card} className="px-2 py-0.5 bg-white/10 text-white/50 text-[10px] font-bold rounded">
