@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { AuthProvider } from "@/lib/auth";
 import { ThemeProvider } from "@/lib/theme";
 import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Products from "@/pages/Products";
@@ -63,9 +64,12 @@ function Router() {
 
 function AppLayout() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen flex flex-col" style={{ background: "#f4f4f4" }}>
       <Navbar />
-      <Router />
+      <div className="flex-1">
+        <Router />
+      </div>
+      <Footer />
     </div>
   );
 }
